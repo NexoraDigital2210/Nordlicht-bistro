@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nordlicht Bistro – ein fiktives Restaurant-Demoprojekt von Nexora Digital.">
+  <title>Nordlicht Bistro | Nexora Digital Demo</title>
+  <style>
+    :root{--ink:#17202b;--muted:#66717d;--cream:#f6f3ed;--paper:#fffdf9;--blue:#193b56;--gold:#c69a5b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{background:var(--paper);border-bottom:1px solid #e8e1d7;position:sticky;top:0;z-index:5}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-family:Georgia,serif;font-size:1.45rem;letter-spacing:.08em;font-weight:700}
+    .brand span{color:var(--gold)} nav{display:flex;gap:28px;font-size:.92rem;color:#4c5863}
+    .nav a:hover,.text-link:hover{color:var(--gold)} .menu{display:none;border:0;background:none;font-size:1.5rem}
+    .hero{min-height:590px;display:grid;align-items:center;color:white;background:linear-gradient(90deg,rgba(10,24,34,.88),rgba(10,24,34,.35)),radial-gradient(ellipse at 75% 40%,#a8794e 0%,#4e4b43 27%,#1b303a 65%,#10212c 100%);position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid rgba(255,255,255,.16);border-radius:50%;right:5%;top:8%;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 90px rgba(255,255,255,.02)}
+    .hero-inner{position:relative;z-index:1;padding:90px 0;max-width:680px}
+    .eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:.75rem;color:#e4bd83;font-weight:700}
+    h1,h2,h3,p{margin-top:0}h1{font:clamp(3rem,7vw,5.7rem)/1.02 Georgia,serif;margin:20px 0}
+    .hero p{font-size:1.15rem;max-width:520px;color:#e5e8e8}
+    .btn{display:inline-block;background:var(--gold);color:#18232b;padding:14px 22px;border-radius:3px;font-weight:700;margin-top:18px}
+    .btn:hover{filter:brightness(1.08)}section{padding:82px 0}.intro{text-align:center;max-width:700px;margin:0 auto 38px}
+    h2{font:clamp(2rem,4vw,3rem) Georgia,serif;margin-bottom:12px}.intro p,.muted{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:var(--paper);border:1px solid #e9e2d8;padding:26px;border-radius:5px}
+    .dish-art{height:155px;border-radius:4px;margin:-8px -8px 22px;background:radial-gradient(circle at 50% 50%,#e9c88c 0 18%,#9c633d 19% 23%,#334b3d 24% 31%,#eee4d3 32% 47%,#bd9b70 48% 51%,#e5ded2 52%);position:relative}
+    .dish-art.two{background:radial-gradient(circle at 50% 50%,#b85c35 0 17%,#e8c98d 18% 25%,#3e5b3e 26% 32%,#f0e5d4 33% 48%,#b9946a 49% 52%,#e6ddd0 53%)}
+    .dish-art.three{background:radial-gradient(circle at 50% 50%,#d9b36d 0 18%,#f1e4c9 19% 27%,#5a704a 28% 34%,#eee3d1 35% 49%,#a77b51 50% 53%,#e7ded2 54%)}
+    .card h3{font:1.45rem Georgia,serif;margin-bottom:8px}.price{color:#98703e;font-weight:700}
+    .visit{background:#e9e3d9}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+    .info{background:var(--paper);padding:30px;border-radius:5px}.info h3{font:1.5rem Georgia,serif}
+    footer{background:#142633;color:#e8edf0;padding:32px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}
+    .demo{font-size:.78rem;color:#aab8bf;border:1px solid #53636b;padding:7px 10px;border-radius:20px}
+    @media(max-width:700px){nav{display:none}.menu{display:block;color:var(--ink)}.hero{min-height:530px}.hero:after{right:-260px}.cards,.visit-grid{grid-template-columns:1fr}.foot{align-items:flex-start;flex-direction:column}section{padding:62px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#">NORDLICHT<span>.</span></a>
+  <nav aria-label="Hauptnavigation"><a href="#ueber-uns">Das Bistro</a><a href="#karte">Speisekarte</a><a href="#besuch">Besuch planen</a></nav>
+  <a class="menu" href="#besuch" aria-label="Zum Kontakt">☰</a>
+</div></header>
+<main>
+  <section class="hero"><div class="wrap hero-inner">
+    <div class="eyebrow">Genuss in entspannter Atmosphäre</div>
+    <h1>Ein guter Abend<br>beginnt am Tisch.</h1>
+    <p>Willkommen im Nordlicht Bistro. Entdecke saisonale Ideen, ehrliche Küche und einen Ort, an dem man gerne ein bisschen länger bleibt.</p>
+    <a class="btn" href="#karte">Unsere Auswahl entdecken</a>
+  </div></section>
+  <section id="ueber-uns"><div class="wrap intro">
+    <div class="eyebrow">Das Nordlicht Bistro</div><h2>Einfach gut zusammenkommen.</h2>
+    <p>Ein fiktives Bistro-Konzept mit einer klaren, einladenden Website. Hier finden Gäste auf einen Blick das Wichtigste: Angebot, Öffnungszeiten und Kontakt.</p>
+  </div></section>
+  <section id="karte" style="padding-top:0"><div class="wrap">
+    <div class="intro"><div class="eyebrow">Ein kleiner Vorgeschmack</div><h2>Aus unserer Küche</h2><p>Beispielgerichte für dieses Demo-Projekt – keine echte Speisekarte.</p></div>
+    <div class="cards">
+      <article class="card"><div class="dish-art"></div><h3>Garten-Pasta</h3><p class="muted">Mit Kräutern, saisonalem Gemüse und Parmesan.</p><div class="price">14,50 € · Beispielpreis</div></article>
+      <article class="card"><div class="dish-art two"></div><h3>Bistro-Burger</h3><p class="muted">Hausgemachte Sauce, knackiger Salat und Ofenkartoffeln.</p><div class="price">16,00 € · Beispielpreis</div></article>
+      <article class="card"><div class="dish-art three"></div><h3>Ofengemüse-Bowl</h3><p class="muted">Buntes Gemüse, Getreide und Zitronen-Dressing.</p><div class="price">13,00 € · Beispielpreis</div></article>
+    </div>
+  </div></section>
+  <section class="visit" id="besuch"><div class="wrap">
+    <div class="intro"><div class="eyebrow">Gut zu wissen</div><h2>Besuch planen</h2><p>Diese Angaben sind Platzhalter und werden für einen echten Betrieb durch bestätigte Informationen ersetzt.</p></div>
+    <div class="visit-grid">
+      <div class="info"><h3>Öffnungszeiten</h3><p>Mo–Fr: 11:30–22:00<br>Sa–So: 12:00–23:00</p><p class="muted">Beispielzeiten – nicht echt.</p></div>
+      <div class="info"><h3>Kontakt & Standort</h3><p>Adresse und Telefonnummer werden für einen echten Betrieb ergänzt.</p><p class="muted">Keine echten Kontaktdaten hinterlegt.</p></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><div><strong class="brand">NORDLICHT<span>.</span></strong><div style="font-size:.85rem;color:#aab8bf">Ein Demo-Projekt von Nexora Digital</div></div><div class="demo">FIKTIVE DEMO · KEIN ECHTES RESTAURANT</div></div></footer>
+</body></html>
